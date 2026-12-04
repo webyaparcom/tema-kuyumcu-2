@@ -1,0 +1,47 @@
+{
+  "id": "2uinwt50h4",
+  "name": {
+    "tr": "Gümüş 925",
+    "en": "Silver 925",
+    "ar": "فضة 925",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "Gümüş 925",
+    "en": "Silver 925",
+    "ar": "فضة 925",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "gumus",
+  "icon": "diamond",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "e3uv01"
+    ],
+    "footer": []
+  },
+  "index": 2,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Gümüş 925",
+    "en": "Silver 925",
+    "ar": "فضة 925",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.661Z",
+  "update": "2026-12-03T21:50:53.308Z"
+}

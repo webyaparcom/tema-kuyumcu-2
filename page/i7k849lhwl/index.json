@@ -1,0 +1,47 @@
+{
+  "id": "i7k849lhwl",
+  "name": {
+    "tr": "Alyans",
+    "en": "Wedding Bands",
+    "ar": "دبل الزواج",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "Alyans",
+    "en": "Wedding Bands",
+    "ar": "دبل الزواج",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "alyans",
+  "icon": "diamond",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "e3uv01"
+    ],
+    "footer": []
+  },
+  "index": 7,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Alyans",
+    "en": "Wedding Bands",
+    "ar": "دبل الزواج",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.621Z",
+  "update": "2026-12-03T21:50:53.264Z"
+}

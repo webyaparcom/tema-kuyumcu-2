@@ -1,0 +1,47 @@
+{
+  "id": "07r5w1t21c",
+  "name": {
+    "tr": "Set Takım",
+    "en": "Jewellery Sets",
+    "ar": "أطقم مجوهرات",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "Set Takım",
+    "en": "Jewellery Sets",
+    "ar": "أطقم مجوهرات",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "set",
+  "icon": "diamond",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "e3uv01"
+    ],
+    "footer": []
+  },
+  "index": 3,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Set Takım",
+    "en": "Jewellery Sets",
+    "ar": "أطقم مجوهرات",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.653Z",
+  "update": "2026-12-03T21:50:53.295Z"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "usr_favori",
+  "name": {
+    "tr": "Favorilerim",
+    "en": "My favourites",
+    "ar": "مفضلتي",
+    "de": "Meine Favoriten",
+    "ru": "Мои избранные"
+  },
+  "description": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "favorilerim",
+  "icon": "favorite",
+  "category": "",
+  "status": "pause",
+  "desing": {
+    "header": [],
+    "body": [
+      "0ih9kq"
+    ],
+    "footer": []
+  },
+  "index": 1,
+  "url": "",
+  "title": {
+    "tr": "Favorilerim",
+    "en": "My favourites",
+    "ar": "مفضلتي",
+    "de": "Meine Favoriten",
+    "ru": "Мои избранные"
+  },
+  "date": "2026-12-03T14:03:59.365Z",
+  "update": "2026-12-03T21:50:53.469Z"
+}

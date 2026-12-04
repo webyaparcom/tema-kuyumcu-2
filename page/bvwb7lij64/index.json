@@ -1,0 +1,76 @@
+{
+  "id": "bvwb7lij64",
+  "name": {
+    "tr": "Pırlanta Tektaş Yüzük 0,30 ct",
+    "en": "Diamond Solitaire Ring 0.30 ct",
+    "ar": "خاتم ألماس سوليتير 0.30 قيراط",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "2,6 gr · 14 ayar (585) · işçilik 150 milyem · 0,30 ct G renk VS2 berraklık, IGI sertifikalı. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+    "en": "2.6 g · 14K (585) · labour 150 per mille · 0.30 ct, colour G, clarity VS2, IGI certified. Indicative price; final price set by live rate and weighing.",
+    "ar": "2.6 غ · عيار 14 (585) · المصنعية 150 ميليم · 0.30 قيراط، اللون G، النقاء VS2، شهادة IGI. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "tektas",
+  "icon": "diamond",
+  "category": "pirlanta",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "ihc0m8"
+    ],
+    "footer": []
+  },
+  "index": 11,
+  "url": "",
+  "text": {
+    "tr": "<p>2,6 gr · 14 ayar (585) · işçilik 150 milyem · 0,30 ct G renk VS2 berraklık, IGI sertifikalı. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.</p><ul><li>Ayar (milyem damgası): 14 ayar (585)</li><li>Ağırlık: 2,6 gr</li><li>İşçilik: 150 milyem</li><li>Taş: 0.3 ct · G · VS2 · IGI</li><li><strong>Fiyat (KDV dahil): 79.560 TL</strong></li></ul><p>Fiyat temsilîdir, canlı kur değildir; kesin bedel güncel kur ve tartımla belirlenir.</p>",
+    "en": "<p>2.6 g · 14K (585) · labour 150 per mille · 0.30 ct, colour G, clarity VS2, IGI certified. Indicative price; final price set by live rate and weighing.</p><ul><li>Karat (fineness hallmark): 14K (585)</li><li>Weight: 2.6 g</li><li>Making charge: 150 per mille</li><li>Stone: 0.3 ct · G · VS2 · IGI</li><li><strong>Price (VAT incl.): 79.560 TL</strong></li></ul><p>Indicative price, not a live rate; the final price is set by the current rate and weighing.</p>",
+    "ar": "<p>2.6 غ · عيار 14 (585) · المصنعية 150 ميليم · 0.30 قيراط، اللون G، النقاء VS2، شهادة IGI. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p><ul><li>العيار (دمغة الميليم): عيار 14 (585)</li><li>الوزن: 2.6 غ</li><li>المصنعية: 150 ميليم</li><li>الحجر: 0.3 ct · G · VS2 · IGI</li><li><strong>السعر (شامل الضريبة): 79.560 TL</strong></li></ul><p>السعر تقديري وليس سعرًا حيًا؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p>"
+  },
+  "title": {
+    "tr": "Pırlanta Tektaş Yüzük 0,30 ct",
+    "en": "Diamond Solitaire Ring 0.30 ct",
+    "ar": "خاتم ألماس سوليتير 0.30 قيراط",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.688Z",
+  "update": "2026-12-03T21:50:53.333Z",
+  "desc": {
+    "ayar": {
+      "tr": "14 ayar (585)",
+      "en": "14K (585)",
+      "ar": "عيار 14 (585)"
+    },
+    "agirlik": {
+      "tr": "2,6 gr",
+      "en": "2.6 g",
+      "ar": "2.6 غ"
+    },
+    "iscilik": {
+      "tr": "150 milyem",
+      "en": "150 per mille",
+      "ar": "150 ميليم"
+    }
+  },
+  "price": 79560,
+  "stock": 25,
+  "stock_status": "in_stock",
+  "image": "/img/kuyumcu-urun-yuzuk-1.webp",
+  "badges": [
+    "new"
+  ],
+  "sku": "tektas"
+}

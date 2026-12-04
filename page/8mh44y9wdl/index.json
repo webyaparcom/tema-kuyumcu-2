@@ -1,0 +1,49 @@
+{
+  "id": "8mh44y9wdl",
+  "name": {
+    "tr": "Ürünler",
+    "en": "Products",
+    "ar": "المنتجات",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "Pırlanta, alyans, kolye, küpe, set ve gümüş ürünler; kategori ve fiyata göre süzün.",
+    "en": "Diamonds, wedding bands, necklaces, earrings, sets and silver; filter by category and price.",
+    "ar": "ألماس ودبل زواج وقلائد وأقراط وأطقم وفضة؛ صفِّ حسب الفئة والسعر.",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "pırlanta, alyans, tektaş, 14 ayar kolye, 18 ayar küpe, gümüş 925",
+    "en": "diamond, wedding band, solitaire, 14K necklace, 18K earrings, silver 925",
+    "ar": "ألماس، دبلة زواج، سوليتير، قلادة عيار 14، أقراط عيار 18، فضة 925",
+    "de": "",
+    "ru": ""
+  },
+  "path": "urunler",
+  "icon": "storefront",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "cucy17",
+      "e3kv01",
+      "e3uv01"
+    ],
+    "footer": []
+  },
+  "index": 0,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Ürünler",
+    "en": "Products",
+    "ar": "المنتجات",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.914Z",
+  "update": "2026-12-03T21:50:53.508Z"
+}

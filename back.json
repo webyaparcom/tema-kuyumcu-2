@@ -1,0 +1,191 @@
+{
+  "name": "Back",
+  "path": "back",
+  "modulestatus": {
+    "body": true,
+    "icon": true,
+    "detail": false
+  },
+  "desing": {
+    "header": [],
+    "body": [],
+    "footer": []
+  },
+  "data": [
+    {
+      "id": "bck_login",
+      "name": {
+        "tr": "Giriş",
+        "en": "Sign in",
+        "ar": "تسجيل الدخول",
+        "de": "Anmelden",
+        "ru": "Вход"
+      },
+      "description": {
+        "tr": "",
+        "en": "",
+        "ar": "",
+        "de": "",
+        "ru": ""
+      },
+      "path": "login",
+      "icon": "login",
+      "category": "",
+      "status": "pause",
+      "desing": {
+        "header": [],
+        "body": [
+          "j6kx78"
+        ],
+        "footer": []
+      },
+      "index": 0
+    },
+    {
+      "id": "bck_kayit",
+      "name": {
+        "tr": "Kayıt",
+        "en": "Register",
+        "ar": "إنشاء حساب",
+        "de": "Anmeldung",
+        "ru": "Запись"
+      },
+      "description": {
+        "tr": "",
+        "en": "",
+        "ar": "",
+        "de": "",
+        "ru": ""
+      },
+      "path": "kayit",
+      "icon": "person_add",
+      "category": "",
+      "status": "pause",
+      "desing": {
+        "header": [],
+        "body": [
+          "txctbp"
+        ],
+        "footer": []
+      },
+      "index": 1
+    },
+    {
+      "id": "bck_sifre",
+      "name": {
+        "tr": "Şifre sıfırlama",
+        "en": "Reset password",
+        "ar": "استعادة كلمة المرور",
+        "de": "",
+        "ru": ""
+      },
+      "description": {
+        "tr": "",
+        "en": "",
+        "ar": "",
+        "de": "",
+        "ru": ""
+      },
+      "path": "sifre-sifirlama",
+      "icon": "lock_reset",
+      "category": "",
+      "status": "pause",
+      "desing": {
+        "header": [],
+        "body": [
+          "apyyvf"
+        ],
+        "footer": []
+      },
+      "index": 2
+    },
+    {
+      "id": "bck_sepet",
+      "name": {
+        "tr": "Sepetim",
+        "en": "My cart",
+        "ar": "سلتي",
+        "de": "Mein Warenkorb",
+        "ru": "Моя корзина"
+      },
+      "description": {
+        "tr": "Sepetinizdeki ürünler.",
+        "en": "The products in your cart.",
+        "ar": "المنتجات في سلتك.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "sepetim",
+      "icon": "shopping_cart",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "i521di"
+        ],
+        "footer": []
+      },
+      "index": 3
+    },
+    {
+      "id": "bck_odeme",
+      "name": {
+        "tr": "Ödeme",
+        "en": "Checkout",
+        "ar": "إتمام الدفع",
+        "de": "Zahlung",
+        "ru": "Оплата"
+      },
+      "description": {
+        "tr": "Demo ödeme adımı — gerçek ödeme alınmaz.",
+        "en": "Demo checkout — no real payment is taken.",
+        "ar": "خطوة دفع تجريبية — لا يتم تحصيل أي دفعة.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "odeme",
+      "icon": "credit_card",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "oq4gs9"
+        ],
+        "footer": []
+      },
+      "index": 4
+    },
+    {
+      "id": "bck_onay",
+      "name": {
+        "tr": "Sipariş onayı",
+        "en": "Order confirmation",
+        "ar": "تأكيد الطلب",
+        "de": "",
+        "ru": ""
+      },
+      "description": {
+        "tr": "Demo sipariş onayı.",
+        "en": "Demo order confirmation.",
+        "ar": "تأكيد طلب تجريبي.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "siparis-onay",
+      "icon": "check_circle",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "0yqbt4"
+        ],
+        "footer": []
+      },
+      "index": 5
+    }
+  ],
+  "desc": []
+}

@@ -1,0 +1,46 @@
+{
+  "id": "bck_kayit",
+  "name": {
+    "tr": "Kayıt",
+    "en": "Register",
+    "ar": "إنشاء حساب",
+    "de": "Anmeldung",
+    "ru": "Запись"
+  },
+  "description": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "kayit",
+  "icon": "person_add",
+  "category": "",
+  "status": "pause",
+  "desing": {
+    "header": [],
+    "body": [
+      "txctbp"
+    ],
+    "footer": []
+  },
+  "index": 1,
+  "url": "",
+  "title": {
+    "tr": "Kayıt",
+    "en": "Register",
+    "ar": "إنشاء حساب",
+    "de": "Anmeldung",
+    "ru": "Запись"
+  },
+  "date": "2026-12-03T14:03:59.365Z",
+  "update": "2026-12-03T21:50:53.450Z"
+}

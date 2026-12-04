@@ -1,0 +1,51 @@
+{
+  "id": "uyeliksozlesmesi",
+  "name": {
+    "tr": "Üyelik Sözleşmesi",
+    "en": "Membership Agreement",
+    "ar": "اتفاقية العضوية",
+    "de": "",
+    "ru": ""
+  },
+  "description": {
+    "tr": "Üyelik Sözleşmesi",
+    "en": "Membership Agreement",
+    "ar": "اتفاقية العضوية",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "uyelik-sozlesmesi",
+  "icon": "gavel",
+  "category": "",
+  "status": "pause",
+  "desing": {
+    "header": [],
+    "body": [],
+    "footer": []
+  },
+  "index": 15,
+  "url": "",
+  "text": {
+    "tr": "<h2>Üyelik Sözleşmesi</h2>\n<p>Bu demo sitede üyelik sistemi yoktur.</p>\n<p><em>Bu metin demo amaçlı örnektir; hukuki danışmanlık yerine geçmez.</em></p>",
+    "en": "<h2>Membership Agreement</h2>\n<p>This demo site has no membership system.</p>\n<p><em>This text is a sample for demonstration purposes and is not legal advice.</em></p>",
+    "ar": "<h2>اتفاقية العضوية</h2>\n<p>لا يوجد نظام عضوية في هذا الموقع التجريبي.</p>\n<p><em>هذا النص مثال لأغراض العرض التجريبي ولا يُعدّ استشارة قانونية.</em></p>",
+    "de": "",
+    "ru": ""
+  },
+  "title": {
+    "tr": "Üyelik Sözleşmesi",
+    "en": "Membership Agreement",
+    "ar": "اتفاقية العضوية",
+    "de": "",
+    "ru": ""
+  },
+  "date": "2026-12-03T14:03:59.365Z",
+  "update": "2026-12-03T21:50:53.595Z"
+}

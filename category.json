@@ -1,0 +1,266 @@
+{
+  "data": [
+    {
+      "id": "41uqvhngp7",
+      "name": {
+        "tr": "Yatırım Altını",
+        "en": "Investment Gold",
+        "ar": "ذهب استثماري",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "Yatırım Altını",
+        "en": "Investment Gold",
+        "ar": "ذهب استثماري",
+        "de": "",
+        "ru": ""
+      },
+      "path": "yatirim-altini",
+      "icon": "diamond",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "e3uv01"
+        ],
+        "footer": []
+      },
+      "index": 0
+    },
+    {
+      "id": "4ourvq1jp7",
+      "name": {
+        "tr": "Ziynet Altını",
+        "en": "Gold Coins",
+        "ar": "ليرات ذهبية",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "Ziynet Altını",
+        "en": "Gold Coins",
+        "ar": "ليرات ذهبية",
+        "de": "",
+        "ru": ""
+      },
+      "path": "ziynet-altini",
+      "icon": "diamond",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "e3uv01"
+        ],
+        "footer": []
+      },
+      "index": 1
+    },
+    {
+      "id": "2uinwt50h4",
+      "name": {
+        "tr": "Gümüş 925",
+        "en": "Silver 925",
+        "ar": "فضة 925",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "Gümüş 925",
+        "en": "Silver 925",
+        "ar": "فضة 925",
+        "de": "",
+        "ru": ""
+      },
+      "path": "gumus",
+      "icon": "diamond",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "e3uv01"
+        ],
+        "footer": []
+      },
+      "index": 2
+    },
+    {
+      "id": "07r5w1t21c",
+      "name": {
+        "tr": "Set Takım",
+        "en": "Jewellery Sets",
+        "ar": "أطقم مجوهرات",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "Set Takım",
+        "en": "Jewellery Sets",
+        "ar": "أطقم مجوهرات",
+        "de": "",
+        "ru": ""
+      },
+      "path": "set",
+      "icon": "diamond",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "e3uv01"
+        ],
+        "footer": []
+      },
+      "index": 3
+    },
+    {
+      "id": "1urzivksc8",
+      "name": {
+        "tr": "Yüzük",
+        "en": "Rings",
+        "ar": "خواتم",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "Yüzük",
+        "en": "Rings",
+        "ar": "خواتم",
+        "de": "Ring",
+        "ru": "Кольцо"
+      },
+      "path": "yuzuk",
+      "icon": "diamond",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "e3uv01"
+        ],
+        "footer": []
+      },
+      "index": 4
+    },
+    {
+      "id": "nw9gm2lepi",
+      "name": {
+        "tr": "Küpe",
+        "en": "Earrings",
+        "ar": "أقراط",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "Küpe",
+        "en": "Earrings",
+        "ar": "أقراط",
+        "de": "Ohrring",
+        "ru": "Серьга"
+      },
+      "path": "kupe",
+      "icon": "diamond",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "e3uv01"
+        ],
+        "footer": []
+      },
+      "index": 5
+    },
+    {
+      "id": "urbulo70dk",
+      "name": {
+        "tr": "Kolye",
+        "en": "Necklaces",
+        "ar": "قلائد",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "Kolye",
+        "en": "Necklaces",
+        "ar": "قلائد",
+        "de": "Halskette",
+        "ru": "Колье"
+      },
+      "path": "kolye",
+      "icon": "diamond",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "e3uv01"
+        ],
+        "footer": []
+      },
+      "index": 6
+    },
+    {
+      "id": "i7k849lhwl",
+      "name": {
+        "tr": "Alyans",
+        "en": "Wedding Bands",
+        "ar": "دبل الزواج",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "Alyans",
+        "en": "Wedding Bands",
+        "ar": "دبل الزواج",
+        "de": "",
+        "ru": ""
+      },
+      "path": "alyans",
+      "icon": "diamond",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "e3uv01"
+        ],
+        "footer": []
+      },
+      "index": 7
+    },
+    {
+      "id": "d3ccyehua0",
+      "name": {
+        "tr": "Pırlanta",
+        "en": "Diamonds",
+        "ar": "ألماس",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "Pırlanta",
+        "en": "Diamonds",
+        "ar": "ألماس",
+        "de": "",
+        "ru": ""
+      },
+      "path": "pirlanta",
+      "icon": "diamond",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "e3uv01"
+        ],
+        "footer": []
+      },
+      "index": 8
+    }
+  ],
+  "desc": []
+}

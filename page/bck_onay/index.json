@@ -1,0 +1,46 @@
+{
+  "id": "bck_onay",
+  "name": {
+    "tr": "Sipariş onayı",
+    "en": "Order confirmation",
+    "ar": "تأكيد الطلب",
+    "de": "",
+    "ru": ""
+  },
+  "description": {
+    "tr": "Demo sipariş onayı.",
+    "en": "Demo order confirmation.",
+    "ar": "تأكيد طلب تجريبي.",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "siparis-onay",
+  "icon": "check_circle",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "0yqbt4"
+    ],
+    "footer": []
+  },
+  "index": 5,
+  "url": "",
+  "title": {
+    "tr": "Sipariş onayı",
+    "en": "Order confirmation",
+    "ar": "تأكيد الطلب",
+    "de": "",
+    "ru": ""
+  },
+  "date": "2026-12-03T14:03:59.365Z",
+  "update": "2026-12-03T21:50:53.501Z"
+}

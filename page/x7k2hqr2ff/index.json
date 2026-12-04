@@ -1,0 +1,74 @@
+{
+  "id": "x7k2hqr2ff",
+  "name": {
+    "tr": "925 Ayar Gümüş Kolye",
+    "en": "925 Silver Necklace",
+    "ar": "قلادة فضة عيار 925",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "6 gr · 925 ayar gümüş · işçilik 450 TL. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+    "en": "6 g · 925 sterling silver · labour 450 TRY. Indicative price; final price set by live rate and weighing.",
+    "ar": "6 غ · فضة عيار 925 · المصنعية 450 ليرة. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "gumus-kolye",
+  "icon": "diamond",
+  "category": "gumus",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "s1sw8g"
+    ],
+    "footer": []
+  },
+  "index": 4,
+  "url": "",
+  "text": {
+    "tr": "<p>6 gr · 925 ayar gümüş · işçilik 450 TL. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.</p><ul><li>Ayar (milyem damgası): 925 ayar gümüş</li><li>Ağırlık: 6 gr</li><li>İşçilik: 450 TL</li><li><strong>Fiyat (KDV dahil): 940 TL</strong></li></ul><p>Fiyat temsilîdir, canlı kur değildir; kesin bedel güncel kur ve tartımla belirlenir.</p>",
+    "en": "<p>6 g · 925 sterling silver · labour 450 TRY. Indicative price; final price set by live rate and weighing.</p><ul><li>Karat (fineness hallmark): 925 sterling silver</li><li>Weight: 6 g</li><li>Making charge: 450 TL</li><li><strong>Price (VAT incl.): 940 TL</strong></li></ul><p>Indicative price, not a live rate; the final price is set by the current rate and weighing.</p>",
+    "ar": "<p>6 غ · فضة عيار 925 · المصنعية 450 ليرة. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p><ul><li>العيار (دمغة الميليم): فضة عيار 925</li><li>الوزن: 6 غ</li><li>المصنعية: 450 ليرة</li><li><strong>السعر (شامل الضريبة): 940 TL</strong></li></ul><p>السعر تقديري وليس سعرًا حيًا؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p>"
+  },
+  "title": {
+    "tr": "925 Ayar Gümüş Kolye",
+    "en": "925 Silver Necklace",
+    "ar": "قلادة فضة عيار 925",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.757Z",
+  "update": "2026-12-03T21:50:53.399Z",
+  "desc": {
+    "ayar": {
+      "tr": "925 ayar gümüş",
+      "en": "925 sterling silver",
+      "ar": "فضة عيار 925"
+    },
+    "agirlik": {
+      "tr": "6 gr",
+      "en": "6 g",
+      "ar": "6 غ"
+    },
+    "iscilik": {
+      "tr": "450 TL",
+      "en": "450 TL",
+      "ar": "450 ليرة"
+    }
+  },
+  "price": 940,
+  "stock": 25,
+  "stock_status": "in_stock",
+  "image": "/img/kuyumcu-urun-kolye-1.webp",
+  "badges": [],
+  "sku": "gumus-kolye"
+}

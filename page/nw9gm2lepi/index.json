@@ -1,0 +1,47 @@
+{
+  "id": "nw9gm2lepi",
+  "name": {
+    "tr": "Küpe",
+    "en": "Earrings",
+    "ar": "أقراط",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "Küpe",
+    "en": "Earrings",
+    "ar": "أقراط",
+    "de": "Ohrring",
+    "ru": "Серьга"
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "kupe",
+  "icon": "diamond",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "e3uv01"
+    ],
+    "footer": []
+  },
+  "index": 5,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Küpe",
+    "en": "Earrings",
+    "ar": "أقراط",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.637Z",
+  "update": "2026-12-03T21:50:53.279Z"
+}

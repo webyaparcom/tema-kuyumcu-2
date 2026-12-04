@@ -28,7 +28,11 @@
         "body": [],
         "footer": []
       },
-      "index": 0
+      "index": 0,
+      "ceviriBekleyen": [
+        "de",
+        "ru"
+      ]
     },
     {
       "id": "vizyon",
@@ -55,7 +59,11 @@
         "body": [],
         "footer": []
       },
-      "index": 1
+      "index": 1,
+      "ceviriBekleyen": [
+        "de",
+        "ru"
+      ]
     },
     {
       "id": "kalitepolitikamiz",
@@ -82,7 +90,11 @@
         "body": [],
         "footer": []
       },
-      "index": 2
+      "index": 2,
+      "ceviriBekleyen": [
+        "de",
+        "ru"
+      ]
     },
     {
       "id": "gizlilikpolitikasi",
@@ -100,10 +112,10 @@
         "de": "Datenschutzerklärung",
         "ru": "Политика конфиденциальности"
       },
-      "path": "gizlilikpolitikasi",
+      "path": "gizlilik-politikasi",
       "icon": "privacy_tip",
       "category": "",
-      "status": "play",
+      "status": "pause",
       "desing": {
         "header": [],
         "body": [],
@@ -130,7 +142,7 @@
       "path": "kisiselveriler",
       "icon": "shield",
       "category": "",
-      "status": "play",
+      "status": "pause",
       "desing": {
         "header": [],
         "body": [],
@@ -184,7 +196,7 @@
       "path": "yasaluyari",
       "icon": "policy",
       "category": "",
-      "status": "play",
+      "status": "pause",
       "desing": {
         "header": [],
         "body": [],
@@ -202,14 +214,72 @@
         "ru": "Политика cookie"
       },
       "description": {
-        "tr": "Bu politika, {{firma_unvan}} tarafından işletilen bu internet sitesinde kullanılan çerezleri, bunların hangi amaçlarla kullanıldığını ve tercihlerinizi…",
-        "en": "Which cookies are used on this website, for what purposes, and how you can manage your preferences.",
-        "ar": "ما هي ملفات تعريف الارتباط المستخدمة في هذا الموقع، ولأي أغراض، وكيف يمكنكم إدارة تفضيلاتكم.",
-        "de": "Diese Richtlinie beschreibt die auf dieser von {{firma_unvan}} betriebenen Website verwendeten Cookies, deren Zwecke und Ihre Einstellungen…",
-        "ru": "Данная политика описывает используемые на этом сайте, управляемом {{firma_unvan}}, файлы cookie, их цели и ваши настройки…"
+        "tr": "Çerez Politikası",
+        "en": "Cookie Policy",
+        "ar": "سياسة ملفات تعريف الارتباط",
+        "de": "Cookie-Richtlinie",
+        "ru": "Политика cookie"
       },
       "path": "cerez-politikasi",
       "icon": "cookie",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "index": 7
+    },
+    {
+      "id": "satici-bilgileri",
+      "name": {
+        "tr": "Satıcı Bilgileri",
+        "en": "Seller Information",
+        "ar": "بيانات البائع",
+        "de": "",
+        "ru": ""
+      },
+      "description": {
+        "tr": "Satıcı Bilgileri",
+        "en": "Seller Information",
+        "ar": "بيانات البائع",
+        "de": "",
+        "ru": ""
+      },
+      "path": "satici-bilgileri",
+      "icon": "storefront",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "index": 8,
+      "ceviriBekleyen": [
+        "de",
+        "ru"
+      ]
+    },
+    {
+      "id": "islem-rehberi",
+      "name": {
+        "tr": "İşlem Rehberi",
+        "en": "Transaction Guide",
+        "ar": "دليل المعاملات",
+        "de": "",
+        "ru": ""
+      },
+      "description": {
+        "tr": "Bu rehber, kuyumcu-2.webyapar.com üzerinde sık yapılan işlemleri ve bu işlemlerle ilgili haklarınızı adım adım açıklar. Amacımız, bir talebinizi hangi…",
+        "en": "A step-by-step guide to common transactions on this website and your related rights: orders, returns, complaints and applications.",
+        "ar": "دليل خطوة بخطوة للمعاملات الشائعة في هذا الموقع وحقوقكم المتعلقة بها: الطلبات والإرجاع والشكاوى.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "islem-rehberi",
+      "icon": "menu_book",
       "category": "",
       "status": "pause",
       "desing": {
@@ -217,7 +287,174 @@
         "body": [],
         "footer": []
       },
-      "index": 7
+      "index": 9
+    },
+    {
+      "name": {
+        "tr": "Hakkımızda",
+        "en": "About",
+        "ar": "من نحن",
+        "de": "Über uns",
+        "ru": "О нас"
+      },
+      "status": "play",
+      "id": "hakkimizda",
+      "path": "hakkimizda",
+      "category": "",
+      "url": "",
+      "index": 10,
+      "icon": "info",
+      "desing": {
+        "header": [],
+        "body": [
+          "e3in01"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Lâl Mücevher, İzmir Alsancak’ta pırlanta ve alyans üzerine çalışan kurgusal bir online butiktir; her parça milyem damgası ve tartım kaydıyla gönderilir.",
+        "en": "Lâl Jewellery is a fictional online boutique in Izmir Alsancak focused on diamonds and wedding bands; every piece ships with its hallmark and weighing record.",
+        "ar": "لال للمجوهرات متجر إلكتروني افتراضي في ألسنجاك بإزمير متخصص في الألماس والدبل؛ تُشحن كل قطعة مع دمغة العيار وسجل الوزن."
+      }
+    },
+    {
+      "name": {
+        "tr": "İletişim",
+        "en": "Contact",
+        "ar": "اتصل بنا",
+        "de": "Kontakt",
+        "ru": "Контакты"
+      },
+      "status": "play",
+      "id": "iletisim",
+      "path": "iletisim",
+      "category": "",
+      "url": "",
+      "index": 11,
+      "icon": "contact_mail",
+      "desing": {
+        "header": [],
+        "body": [
+          "e3ct01",
+          "e3mp01"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Adres, telefon ve e-posta.",
+        "en": "Address, phone and email.",
+        "ar": "العنوان والهاتف والبريد."
+      }
+    },
+    {
+      "id": "onbilgilendirmeformu",
+      "name": {
+        "tr": "Ön Bilgilendirme Formu",
+        "en": "Pre-Contract Information",
+        "ar": "نموذج المعلومات المسبقة",
+        "de": "",
+        "ru": ""
+      },
+      "description": {
+        "tr": "Ön Bilgilendirme Formu",
+        "en": "Pre-Contract Information",
+        "ar": "نموذج المعلومات المسبقة",
+        "de": "",
+        "ru": ""
+      },
+      "path": "on-bilgilendirme-formu",
+      "icon": "gavel",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "index": 12
+    },
+    {
+      "id": "mesafelisatis",
+      "name": {
+        "tr": "Mesafeli Satış Sözleşmesi",
+        "en": "Distance Sales Agreement",
+        "ar": "عقد البيع عن بُعد",
+        "de": "",
+        "ru": ""
+      },
+      "description": {
+        "tr": "Mesafeli Satış Sözleşmesi",
+        "en": "Distance Sales Agreement",
+        "ar": "عقد البيع عن بُعد",
+        "de": "",
+        "ru": ""
+      },
+      "path": "mesafeli-satis-sozlesmesi",
+      "icon": "gavel",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "index": 13
+    },
+    {
+      "id": "iadeveteslimat",
+      "name": {
+        "tr": "İade ve Teslimat",
+        "en": "Returns and Delivery",
+        "ar": "الاسترجاع والتسليم",
+        "de": "",
+        "ru": ""
+      },
+      "description": {
+        "tr": "İade ve Teslimat",
+        "en": "Returns and Delivery",
+        "ar": "الاسترجاع والتسليم",
+        "de": "",
+        "ru": ""
+      },
+      "path": "iade-ve-teslimat",
+      "icon": "gavel",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "index": 14
+    },
+    {
+      "id": "uyeliksozlesmesi",
+      "name": {
+        "tr": "Üyelik Sözleşmesi",
+        "en": "Membership Agreement",
+        "ar": "اتفاقية العضوية",
+        "de": "",
+        "ru": ""
+      },
+      "description": {
+        "tr": "Üyelik Sözleşmesi",
+        "en": "Membership Agreement",
+        "ar": "اتفاقية العضوية",
+        "de": "",
+        "ru": ""
+      },
+      "path": "uyelik-sozlesmesi",
+      "icon": "gavel",
+      "category": "",
+      "status": "pause",
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "index": 15
     }
   ]
 }
