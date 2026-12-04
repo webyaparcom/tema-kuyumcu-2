@@ -1,7 +1,13 @@
 {
   "data": [
     {
-      "name": "Sayfalar",
+      "name": {
+        "tr": "Sayfalar",
+        "en": "Sayfalar",
+        "ar": "Sayfalar",
+        "de": "Sayfalar",
+        "ru": "Sayfalar"
+      },
       "path": "page",
       "desc": [],
       "data": [],
@@ -19,14 +25,53 @@
       }
     },
     {
-      "name": "Ürünler",
+      "name": {
+        "tr": "Ürünler",
+        "en": "Ürünler",
+        "ar": "Ürünler",
+        "de": "Ürünler",
+        "ru": "Ürünler"
+      },
       "path": "products",
-      "desc": [],
+      "desc": [
+        {
+          "path": "ayar",
+          "name": {
+            "tr": "Ayar",
+            "en": "Karat",
+            "ar": "العيار",
+            "de": "Einstellung",
+            "ru": "Настройка"
+          }
+        },
+        {
+          "path": "agirlik",
+          "name": {
+            "tr": "Ağırlık",
+            "en": "Weight",
+            "ar": "الوزن",
+            "de": "Gewicht",
+            "ru": "Вес"
+          }
+        },
+        {
+          "path": "iscilik",
+          "name": {
+            "tr": "İşçilik",
+            "en": "Making charge",
+            "ar": "المصنعية",
+            "de": "Handwerk",
+            "ru": "Работа"
+          }
+        }
+      ],
       "data": [],
       "index": 1,
       "desing": {
         "header": [],
-        "body": [],
+        "body": [
+          "x9fysd"
+        ],
         "footer": []
       },
       "modulestatus": {
@@ -36,7 +81,13 @@
       }
     },
     {
-      "name": "Kurumsal",
+      "name": {
+        "tr": "Kurumsal",
+        "en": "Kurumsal",
+        "ar": "Kurumsal",
+        "de": "Kurumsal",
+        "ru": "Kurumsal"
+      },
       "path": "kurumsal",
       "desc": [],
       "data": [],
@@ -52,6 +103,63 @@
         "detail": true,
         "body": true
       }
+    },
+    {
+      "path": "user",
+      "name": {
+        "tr": "Uye",
+        "en": "",
+        "ar": "",
+        "de": "",
+        "ru": ""
+      },
+      "icon": "person",
+      "active": true,
+      "modulestatus": {
+        "body": true,
+        "icon": true,
+        "detail": false
+      },
+      "index": 3
+    },
+    {
+      "path": "back",
+      "name": {
+        "tr": "Misafir",
+        "en": "",
+        "ar": "",
+        "de": "Gast",
+        "ru": "Гость"
+      },
+      "icon": "lock_open",
+      "active": true,
+      "modulestatus": {
+        "body": true,
+        "icon": true,
+        "detail": false
+      },
+      "index": 4
+    },
+    {
+      "name": {
+        "tr": "Kategoriler",
+        "en": "Categories",
+        "ar": "الفئات",
+        "de": "Kategorien",
+        "ru": "Категории"
+      },
+      "path": "category",
+      "icon": "category",
+      "active": true,
+      "desc": [],
+      "data": [],
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "modulestatus": {},
+      "index": 5
     }
   ]
 }

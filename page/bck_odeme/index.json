@@ -1,0 +1,46 @@
+{
+  "id": "bck_odeme",
+  "name": {
+    "tr": "Ödeme",
+    "en": "Checkout",
+    "ar": "إتمام الدفع",
+    "de": "Zahlung",
+    "ru": "Оплата"
+  },
+  "description": {
+    "tr": "Demo ödeme adımı — gerçek ödeme alınmaz.",
+    "en": "Demo checkout — no real payment is taken.",
+    "ar": "خطوة دفع تجريبية — لا يتم تحصيل أي دفعة.",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "odeme",
+  "icon": "credit_card",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "oq4gs9"
+    ],
+    "footer": []
+  },
+  "index": 4,
+  "url": "",
+  "title": {
+    "tr": "Ödeme",
+    "en": "Checkout",
+    "ar": "إتمام الدفع",
+    "de": "Zahlung",
+    "ru": "Оплата"
+  },
+  "date": "2026-12-03T14:03:59.365Z",
+  "update": "2026-12-03T21:50:53.495Z"
+}

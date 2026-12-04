@@ -1,0 +1,76 @@
+{
+  "id": "470214ocfv",
+  "name": {
+    "tr": "14 Ayar Alyans Çifti",
+    "en": "14K Wedding Band Pair",
+    "ar": "زوج دبل زواج عيار 14",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "8,2 gr · 14 ayar (585) · işçilik 90 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+    "en": "8.2 g · 14K (585) · labour 90 per mille. Indicative price; final price set by live rate and weighing.",
+    "ar": "8.2 غ · عيار 14 (585) · المصنعية 90 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "alyans-cifti",
+  "icon": "diamond",
+  "category": "alyans",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "0zsg2u"
+    ],
+    "footer": []
+  },
+  "index": 9,
+  "url": "",
+  "text": {
+    "tr": "<p>8,2 gr · 14 ayar (585) · işçilik 90 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.</p><ul><li>Ayar (milyem damgası): 14 ayar (585)</li><li>Ağırlık: 8,2 gr</li><li>İşçilik: 90 milyem</li><li>Çift fiyatıdır; iç yüzeye isim/tarih kazıma ücretsiz</li><li><strong>Fiyat (KDV dahil): 33.490 TL</strong></li></ul><p>Fiyat temsilîdir, canlı kur değildir; kesin bedel güncel kur ve tartımla belirlenir.</p>",
+    "en": "<p>8.2 g · 14K (585) · labour 90 per mille. Indicative price; final price set by live rate and weighing.</p><ul><li>Karat (fineness hallmark): 14K (585)</li><li>Weight: 8.2 g</li><li>Making charge: 90 per mille</li><li>Price per pair; free inner engraving</li><li><strong>Price (VAT incl.): 33.490 TL</strong></li></ul><p>Indicative price, not a live rate; the final price is set by the current rate and weighing.</p>",
+    "ar": "<p>8.2 غ · عيار 14 (585) · المصنعية 90 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p><ul><li>العيار (دمغة الميليم): عيار 14 (585)</li><li>الوزن: 8.2 غ</li><li>المصنعية: 90 ميليم</li><li>السعر للزوج؛ نقش داخلي مجاني</li><li><strong>السعر (شامل الضريبة): 33.490 TL</strong></li></ul><p>السعر تقديري وليس سعرًا حيًا؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p>"
+  },
+  "title": {
+    "tr": "14 Ayar Alyans Çifti",
+    "en": "14K Wedding Band Pair",
+    "ar": "زوج دبل زواج عيار 14",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.704Z",
+  "update": "2026-12-03T21:50:53.349Z",
+  "desc": {
+    "ayar": {
+      "tr": "14 ayar (585)",
+      "en": "14K (585)",
+      "ar": "عيار 14 (585)"
+    },
+    "agirlik": {
+      "tr": "8,2 gr",
+      "en": "8.2 g",
+      "ar": "8.2 غ"
+    },
+    "iscilik": {
+      "tr": "90 milyem",
+      "en": "90 per mille",
+      "ar": "90 ميليم"
+    }
+  },
+  "price": 33490,
+  "stock": 25,
+  "stock_status": "in_stock",
+  "image": "/img/kuyumcu-urun-yuzuk-2.webp",
+  "badges": [
+    "new"
+  ],
+  "sku": "alyans-cifti"
+}

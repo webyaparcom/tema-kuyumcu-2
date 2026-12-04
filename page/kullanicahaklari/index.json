@@ -15,11 +15,11 @@
     "ru": "Права пользователей"
   },
   "keyword": {
-    "tr": "Kullanıcı Hakları",
-    "en": "user rights, consumer rights, data protection rights",
-    "ar": "حقوق المستخدم, حقوق المستهلك, حقوق حماية البيانات",
-    "de": "Nutzerrechte",
-    "ru": "Права пользователей"
+    "tr": "Kullanıcı Hakları, Mihri Kuyum",
+    "en": "user rights, consumer rights, data protection rights, Mihri Kuyum",
+    "ar": "حقوق المستخدم, حقوق المستهلك, حقوق حماية البيانات, Mihri Kuyum",
+    "de": "",
+    "ru": ""
   },
   "path": "kullanicahaklari",
   "icon": "gavel",
@@ -46,11 +46,11 @@
     "de": "Nutzerrechte",
     "ru": "Права пользователей"
   },
-  "date": "2026-11-16T11:23:20.861Z",
-  "update": "2026-11-16T11:41:50.573Z",
-  "sablonIzi": "b99698807e3e95dd",
+  "date": "2026-12-03T14:03:54.057Z",
+  "update": "2026-12-03T21:50:53.545Z",
+  "sablonIzi": "740031b1aca4b325",
   "sablonIziDil": {
-    "en": "02cafdc854246887",
-    "ar": "384c59ed4c855ea8"
+    "en": "740aaad39d82c782",
+    "ar": "f65859c113a45331"
   }
 }

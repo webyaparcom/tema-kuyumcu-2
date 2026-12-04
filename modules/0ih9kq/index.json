@@ -1,0 +1,47 @@
+{
+  "name": "Favorilerim — istek listesi",
+  "description": "Favori / istek listesi sayfası (OpenCart · Ticimax · İdeaSoft paritesi #33). Liste tarayıcıda MxStore.favori (localStorage mxFavoriV1; misafir, üyelik gerekmez, misafirde sunucuya veri gitmez). Üye oturumunda liste /api/public/uye/favori ile hesaba eşitlenir (E-V10; API yoksa devre-disi, liste yerelde kalır). Kart: görsel, ad (ürün sayfasına), fiyat, stok, sepete ekle (mxCartV1 sözleşmesi aynen), isteğe bağlı karşılaştır (MxStore.karsilastir, en çok 4) ve favoriden çıkar. Boş durumda ürünler sayfasına yönlendirme; «favorileri temizle»; sekmeler arası eşitleme. Kalp düğmeleri eticaret-urun-vitrin / eticaret-urun-detay (desing.favoriDugme). Metinler lang.json (@wishlist-*@); mantıksal CSS → RTL.",
+  "version": "2.0.0",
+  "icon": "favorite",
+  "category": "e-commerce",
+  "subCategory": "favorilerim",
+  "tags": ["eticaret", "favori", "wishlist", "istek-listesi", "localstorage", "mxstore", "parite", "rtl"],
+  "desing": {
+    "max": "1200px",
+    "baslik": "",
+    "para": "₺",
+    "urunlerUrl": "urunler",
+    "karsilastirDugme": false,
+    "karsilastirUrl": "",
+    "mxv_hata": { "tr": "Favoriler hesabınızla eşitlenemedi. Liste bu cihazda duruyor.", "en": "Favourites could not be synced with your account. The list is kept on this device." },
+    "mxv_yogun": { "tr": "Çok fazla istek gönderildi; eşitleme biraz sonra yeniden denenecek.", "en": "Too many requests; syncing will be retried shortly." },
+    "mxv_ag": { "tr": "Bağlantı kurulamadı; favoriler şimdilik yalnız bu cihazda.", "en": "Could not connect; favourites are on this device only for now." },
+    "mxv_devre_disi": { "tr": "Bu sitede hesap eşitlemesi etkin değil; favorileriniz yalnız bu cihazda saklanır.", "en": "Account sync is not enabled on this site; your favourites are stored on this device only." },
+    "mxv_misafir": { "tr": "Giriş yaparsanız favorileriniz hesabınıza kaydedilir ve tüm cihazlarınızda görünür.", "en": "Sign in to save your favourites to your account and see them on all your devices." },
+    "mxv_esitlendi": { "tr": "Favorileriniz hesabınızla eşitlendi.", "en": "Your favourites are synced with your account." },
+    "yuvarlak": "14px",
+    "bg": "var(--mx-site-bg, #ffffff)",
+    "text": "var(--mx-site-text, #111318)",
+    "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 64%, var(--mx-site-bg, #ffffff))",
+    "kartBg": "var(--mx-site-surface, #f6f7f9)",
+    "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+    "accent": "var(--mx-site-primary, #2563eb)",
+    "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+    "uyari": "var(--mx-site-danger, #c62828)",
+    "bgcolor": "var(--mx-site-bg, #ffffff)",
+    "color": "var(--mx-site-text, #111318)"
+  },
+  "data": [],
+  "veri": {
+    "statik": true,
+    "dinamik": true,
+    "kaynak": "localStorage mxFavoriV1 (MxStore.favori) + üye oturumunda /api/public/uye/favori eşitlemesi (E-V10, eticaret-favorilerim.js)",
+    "alanlar": {
+      "para": "para birimi simgesi",
+      "baslik": "isteğe bağlı başlık (boşsa @my-favorites@)",
+      "urunlerUrl": "boş listede «ürünlere göz at» hedef slug",
+      "karsilastirDugme": "kartlarda karşılaştır düğmesi",
+      "karsilastirUrl": "karşılaştırma sayfası slug (boşsa bağlantı yok)"
+    }
+  }
+}

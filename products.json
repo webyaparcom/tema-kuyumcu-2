@@ -1,23 +1,391 @@
 {
-  "name": "Ürünler",
-  "path": "products",
+  "data": [
+    {
+      "id": "jgf7yq4a3x",
+      "name": {
+        "tr": "22 Ayar Madalyon Kolye",
+        "en": "22K Medallion Necklace",
+        "ar": "قلادة ميدالية عيار 22",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "6,8 gr · 22 ayar (916) · işçilik 60 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "6.8 g · 22K (916) · labour 60 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "6.8 غ · عيار 22 (916) · المصنعية 60 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "kolye-22-madalyon",
+      "icon": "diamond",
+      "category": "kolye",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "gv9is1"
+        ],
+        "footer": []
+      },
+      "index": 0
+    },
+    {
+      "id": "voqsb4ix4h",
+      "name": {
+        "tr": "1 Gram Has Altın (Kartlı)",
+        "en": "1 g Fine Gold Bar (Carded)",
+        "ar": "سبيكة ذهب خالص 1 غرام",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "1 gr · 24 ayar (995) · işçilik 20 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "1 g · 24K (995) · labour 20 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "1 غ · عيار 24 (995) · المصنعية 20 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "gram-1",
+      "icon": "diamond",
+      "category": "yatirim-altini",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "zxgrdz"
+        ],
+        "footer": []
+      },
+      "index": 1
+    },
+    {
+      "id": "ki2amzrnms",
+      "name": {
+        "tr": "Çeyrek Altın",
+        "en": "Quarter Gold Coin",
+        "ar": "ربع ليرة ذهب",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "1,75 gr · 22 ayar (916) · işçilik 30 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "1.75 g · 22K (916) · labour 30 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "1.75 غ · عيار 22 (916) · المصنعية 30 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "ceyrek",
+      "icon": "diamond",
+      "category": "ziynet-altini",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "hrqhrh"
+        ],
+        "footer": []
+      },
+      "index": 2
+    },
+    {
+      "id": "epqv6etj2e",
+      "name": {
+        "tr": "925 Ayar Gümüş Bileklik",
+        "en": "925 Silver Bracelet",
+        "ar": "سوار فضة عيار 925",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "9 gr · 925 ayar gümüş · işçilik 520 TL. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "9 g · 925 sterling silver · labour 520 TRY. Indicative price; final price set by live rate and weighing.",
+        "ar": "9 غ · فضة عيار 925 · المصنعية 520 ليرة. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "gumus-bileklik",
+      "icon": "diamond",
+      "category": "gumus",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "n8y7t1"
+        ],
+        "footer": []
+      },
+      "index": 3
+    },
+    {
+      "id": "x7k2hqr2ff",
+      "name": {
+        "tr": "925 Ayar Gümüş Kolye",
+        "en": "925 Silver Necklace",
+        "ar": "قلادة فضة عيار 925",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "6 gr · 925 ayar gümüş · işçilik 450 TL. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "6 g · 925 sterling silver · labour 450 TRY. Indicative price; final price set by live rate and weighing.",
+        "ar": "6 غ · فضة عيار 925 · المصنعية 450 ليرة. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "gumus-kolye",
+      "icon": "diamond",
+      "category": "gumus",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "s1sw8g"
+        ],
+        "footer": []
+      },
+      "index": 4
+    },
+    {
+      "id": "au4jws60st",
+      "name": {
+        "tr": "14 Ayar Su Yolu Set (Kolye + Küpe)",
+        "en": "14K Tennis Set (Necklace + Earrings)",
+        "ar": "طقم عيار 14 (قلادة + أقراط)",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "9,5 gr · 14 ayar (585) · işçilik 130 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "9.5 g · 14K (585) · labour 130 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "9.5 غ · عيار 14 (585) · المصنعية 130 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "set-14",
+      "icon": "diamond",
+      "category": "set",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "6obvhq"
+        ],
+        "footer": []
+      },
+      "index": 5
+    },
+    {
+      "id": "ezwe40s6v1",
+      "name": {
+        "tr": "14 Ayar Burgu Yüzük",
+        "en": "14K Twisted Ring",
+        "ar": "خاتم مبروم عيار 14",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "2,8 gr · 14 ayar (585) · işçilik 110 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "2.8 g · 14K (585) · labour 110 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "2.8 غ · عيار 14 (585) · المصنعية 110 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "yuzuk-14-burgu",
+      "icon": "diamond",
+      "category": "yuzuk",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "ribz7w"
+        ],
+        "footer": []
+      },
+      "index": 6
+    },
+    {
+      "id": "ke63p3697j",
+      "name": {
+        "tr": "18 Ayar Damla Küpe",
+        "en": "18K Drop Earrings",
+        "ar": "أقراط متدلية عيار 18",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "2,4 gr · 18 ayar (750) · işçilik 150 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "2.4 g · 18K (750) · labour 150 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "2.4 غ · عيار 18 (750) · المصنعية 150 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "kupe-18",
+      "icon": "diamond",
+      "category": "kupe",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "1239u0"
+        ],
+        "footer": []
+      },
+      "index": 7
+    },
+    {
+      "id": "z8q82hylau",
+      "name": {
+        "tr": "14 Ayar Zincir Kolye (Damla Uçlu)",
+        "en": "14K Chain Necklace with Drop Pendant",
+        "ar": "قلادة سلسلة عيار 14 بدلاية",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "3,2 gr · 14 ayar (585) · işçilik 120 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "3.2 g · 14K (585) · labour 120 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "3.2 غ · عيار 14 (585) · المصنعية 120 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "kolye-14",
+      "icon": "diamond",
+      "category": "kolye",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "un77ao"
+        ],
+        "footer": []
+      },
+      "index": 8
+    },
+    {
+      "id": "470214ocfv",
+      "name": {
+        "tr": "14 Ayar Alyans Çifti",
+        "en": "14K Wedding Band Pair",
+        "ar": "زوج دبل زواج عيار 14",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "8,2 gr · 14 ayar (585) · işçilik 90 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "8.2 g · 14K (585) · labour 90 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "8.2 غ · عيار 14 (585) · المصنعية 90 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "alyans-cifti",
+      "icon": "diamond",
+      "category": "alyans",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "0zsg2u"
+        ],
+        "footer": []
+      },
+      "index": 9
+    },
+    {
+      "id": "rqiob5z043",
+      "name": {
+        "tr": "Pırlanta Beştaş Yüzük 0,50 ct",
+        "en": "Five-Stone Diamond Ring 0.50 ct",
+        "ar": "خاتم ألماس خماسي 0.50 قيراط",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "3,4 gr · 18 ayar (750) · işçilik 160 milyem · 0,50 ct F renk VS1 berraklık, IGI sertifikalı. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "3.4 g · 18K (750) · labour 160 per mille · 0.50 ct, colour F, clarity VS1, IGI certified. Indicative price; final price set by live rate and weighing.",
+        "ar": "3.4 غ · عيار 18 (750) · المصنعية 160 ميليم · 0.50 قيراط، اللون F، النقاء VS1، شهادة IGI. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "bestas",
+      "icon": "diamond",
+      "category": "pirlanta",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "umldw9"
+        ],
+        "footer": []
+      },
+      "index": 10
+    },
+    {
+      "id": "bvwb7lij64",
+      "name": {
+        "tr": "Pırlanta Tektaş Yüzük 0,30 ct",
+        "en": "Diamond Solitaire Ring 0.30 ct",
+        "ar": "خاتم ألماس سوليتير 0.30 قيراط",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
+      },
+      "description": {
+        "tr": "2,6 gr · 14 ayar (585) · işçilik 150 milyem · 0,30 ct G renk VS2 berraklık, IGI sertifikalı. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "2.6 g · 14K (585) · labour 150 per mille · 0.30 ct, colour G, clarity VS2, IGI certified. Indicative price; final price set by live rate and weighing.",
+        "ar": "2.6 غ · عيار 14 (585) · المصنعية 150 ميليم · 0.30 قيراط، اللون G، النقاء VS2، شهادة IGI. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+        "de": "",
+        "ru": ""
+      },
+      "path": "tektas",
+      "icon": "diamond",
+      "category": "pirlanta",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "ihc0m8"
+        ],
+        "footer": []
+      },
+      "index": 11
+    }
+  ],
   "desc": [
     {
-      "path": "malzeme",
+      "path": "ayar",
       "name": {
-        "tr": "Malzeme",
-        "en": "Material",
-        "ar": "المادة",
-        "de": "Materialien",
-        "ru": "Материалы"
+        "tr": "Ayar",
+        "en": "Karat",
+        "ar": "العيار",
+        "de": "Einstellung",
+        "ru": "Настройка"
+      }
+    },
+    {
+      "path": "agirlik",
+      "name": {
+        "tr": "Ağırlık",
+        "en": "Weight",
+        "ar": "الوزن",
+        "de": "Gewicht",
+        "ru": "Вес"
+      }
+    },
+    {
+      "path": "iscilik",
+      "name": {
+        "tr": "İşçilik",
+        "en": "Making charge",
+        "ar": "المصنعية",
+        "de": "Handwerk",
+        "ru": "Работа"
       }
     }
   ],
-  "data": [],
-  "index": 1,
   "desing": {
     "header": [],
-    "body": [],
+    "body": [
+      "x9fysd"
+    ],
     "footer": []
   },
   "modulestatus": {

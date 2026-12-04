@@ -1,0 +1,47 @@
+{
+  "id": "perfukitxh",
+  "name": {
+    "tr": "Teslimat ve iade",
+    "en": "Delivery and returns",
+    "ar": "التسليم والاسترجاع",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "Teslimat, iade, garanti ve cayma hakkı bilgileri.",
+    "en": "Delivery, returns, warranty and withdrawal information.",
+    "ar": "معلومات التسليم والاسترجاع والضمان وحق العدول.",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "teslimat, iade, garanti",
+    "en": "delivery, returns, warranty",
+    "ar": "تسليم، استرجاع، ضمان",
+    "de": "",
+    "ru": ""
+  },
+  "path": "teslimat",
+  "icon": "local_shipping",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "scghea"
+    ],
+    "footer": []
+  },
+  "index": 1,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Teslimat ve iade",
+    "en": "Delivery and returns",
+    "ar": "التسليم والاسترجاع",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.924Z",
+  "update": "2026-12-03T21:50:53.514Z"
+}

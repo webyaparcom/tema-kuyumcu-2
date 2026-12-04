@@ -1,0 +1,74 @@
+{
+  "id": "z8q82hylau",
+  "name": {
+    "tr": "14 Ayar Zincir Kolye (Damla Uçlu)",
+    "en": "14K Chain Necklace with Drop Pendant",
+    "ar": "قلادة سلسلة عيار 14 بدلاية",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "3,2 gr · 14 ayar (585) · işçilik 120 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+    "en": "3.2 g · 14K (585) · labour 120 per mille. Indicative price; final price set by live rate and weighing.",
+    "ar": "3.2 غ · عيار 14 (585) · المصنعية 120 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "kolye-14",
+  "icon": "diamond",
+  "category": "kolye",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "un77ao"
+    ],
+    "footer": []
+  },
+  "index": 8,
+  "url": "",
+  "text": {
+    "tr": "<p>3,2 gr · 14 ayar (585) · işçilik 120 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.</p><ul><li>Ayar (milyem damgası): 14 ayar (585)</li><li>Ağırlık: 3,2 gr</li><li>İşçilik: 120 milyem</li><li><strong>Fiyat (KDV dahil): 13.650 TL</strong></li></ul><p>Fiyat temsilîdir, canlı kur değildir; kesin bedel güncel kur ve tartımla belirlenir.</p>",
+    "en": "<p>3.2 g · 14K (585) · labour 120 per mille. Indicative price; final price set by live rate and weighing.</p><ul><li>Karat (fineness hallmark): 14K (585)</li><li>Weight: 3.2 g</li><li>Making charge: 120 per mille</li><li><strong>Price (VAT incl.): 13.650 TL</strong></li></ul><p>Indicative price, not a live rate; the final price is set by the current rate and weighing.</p>",
+    "ar": "<p>3.2 غ · عيار 14 (585) · المصنعية 120 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p><ul><li>العيار (دمغة الميليم): عيار 14 (585)</li><li>الوزن: 3.2 غ</li><li>المصنعية: 120 ميليم</li><li><strong>السعر (شامل الضريبة): 13.650 TL</strong></li></ul><p>السعر تقديري وليس سعرًا حيًا؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p>"
+  },
+  "title": {
+    "tr": "14 Ayar Zincir Kolye (Damla Uçlu)",
+    "en": "14K Chain Necklace with Drop Pendant",
+    "ar": "قلادة سلسلة عيار 14 بدلاية",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.714Z",
+  "update": "2026-12-03T21:50:53.357Z",
+  "desc": {
+    "ayar": {
+      "tr": "14 ayar (585)",
+      "en": "14K (585)",
+      "ar": "عيار 14 (585)"
+    },
+    "agirlik": {
+      "tr": "3,2 gr",
+      "en": "3.2 g",
+      "ar": "3.2 غ"
+    },
+    "iscilik": {
+      "tr": "120 milyem",
+      "en": "120 per mille",
+      "ar": "120 ميليم"
+    }
+  },
+  "price": 13650,
+  "stock": 25,
+  "stock_status": "in_stock",
+  "image": "/img/kuyumcu-urun-kolye-1.webp",
+  "badges": [],
+  "sku": "kolye-14"
+}

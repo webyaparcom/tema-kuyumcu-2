@@ -15,11 +15,11 @@
     "ru": "Наше видение"
   },
   "keyword": {
-    "tr": "Vizyon",
-    "en": "vision, our vision, goals",
-    "ar": "الرؤية, رؤيتنا, الأهداف",
-    "de": "Vision",
-    "ru": "Видение"
+    "tr": "Vizyon, Mihri Kuyum",
+    "en": "vision, our vision, goals, Mihri Kuyum",
+    "ar": "الرؤية, رؤيتنا, الأهداف, Mihri Kuyum",
+    "de": "",
+    "ru": ""
   },
   "path": "vizyon",
   "icon": "visibility",
@@ -33,11 +33,11 @@
   "index": 1,
   "url": "",
   "text": {
-    "tr": "<h2>Vizyonumuz</h2>\n<p>Gaziantep’te kuşaktan kuşağa güvenilen aile kuyumcusu olmak.</p>",
-    "en": "<h2>Our vision</h2>\n<p>To be the family jeweller trusted across generations in Gaziantep.</p>",
-    "ar": "<h2>رؤيتنا</h2>\n<p>أن نكون صائغ العائلة الموثوق عبر الأجيال في غازي عنتاب.</p>",
-    "de": "<h2>Unsere Vision</h2>\n<p>In Gaziantep der Familienjuwelier zu sein, dem Generation für Generation vertraut wird.</p>",
-    "ru": "<h2>Наше видение</h2>\n<p>Быть семейным ювелиром в Газиантепе, которому доверяют из поколения в поколение.</p>"
+    "tr": "<h2>Vizyonumuz</h2>\n<p>Online mücevher alışverişinde Türkiye standardında şeffaf fiyatın örneği olmak.</p>",
+    "en": "<h2>Our vision</h2>\n<p>To be an example of transparent, Turkish-standard pricing in online jewellery shopping.</p>",
+    "ar": "<h2>رؤيتنا</h2>\n<p>أن نكون مثالًا للتسعير الشفاف وفق المعيار التركي في تسوق المجوهرات عبر الإنترنت.</p>",
+    "de": "",
+    "ru": ""
   },
   "title": {
     "tr": "Vizyon",
@@ -46,11 +46,15 @@
     "de": "Vision",
     "ru": "Видение"
   },
-  "date": "2026-11-16T11:23:20.861Z",
-  "update": "2026-11-16T11:41:50.563Z",
+  "date": "2026-12-03T14:03:54.057Z",
+  "update": "2026-12-03T21:50:53.536Z",
   "sablonIzi": "c3ebee5f049bdfb4",
   "sablonIziDil": {
     "en": "67bb554c6c4d5984",
     "ar": "7e4e23377d70548a"
-  }
+  },
+  "ceviriBekleyen": [
+    "de",
+    "ru"
+  ]
 }

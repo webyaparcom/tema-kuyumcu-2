@@ -1,188 +1,64 @@
 {
   "data": [
     {
-      "id": "68jtln02ip",
+      "id": "8mh44y9wdl",
       "name": {
-        "tr": "Koleksiyon",
-        "en": "Collection",
-        "ar": "المجموعة",
-        "de": "Kollektion",
-        "ru": "Коллекция"
+        "tr": "Ürünler",
+        "en": "Products",
+        "ar": "المنتجات",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
       },
       "description": {
-        "tr": "Yüzük, kolye, bilezik ve küpe; fiyat için danışın.",
-        "en": "Rings, necklaces, bangles and earrings; price on request.",
-        "ar": "خواتم وقلائد وأساور وأقراط؛ السعر عند الاستفسار.",
-        "de": "Ringe, Ketten, Armbänder und Ohrringe; Preis auf Anfrage.",
-        "ru": "Кольца, цепочки, браслеты и серьги; цена по запросу."
+        "tr": "Pırlanta, alyans, kolye, küpe, set ve gümüş ürünler; kategori ve fiyata göre süzün.",
+        "en": "Diamonds, wedding bands, necklaces, earrings, sets and silver; filter by category and price.",
+        "ar": "ألماس ودبل زواج وقلائد وأقراط وأطقم وفضة؛ صفِّ حسب الفئة والسعر.",
+        "de": "",
+        "ru": ""
       },
-      "path": "hizmetler",
-      "icon": "work",
+      "path": "urunler",
+      "icon": "storefront",
       "category": "",
       "status": "play",
       "desing": {
         "header": [],
         "body": [
-          "kev618",
-          "rzfj4y"
+          "cucy17",
+          "e3kv01",
+          "e3uv01"
         ],
         "footer": []
       },
       "index": 0
     },
     {
+      "id": "perfukitxh",
       "name": {
-        "tr": "Atölyemiz",
-        "en": "Our workshop",
-        "ar": "ورشتنا",
-        "de": "Unsere Werkstatt",
-        "ru": "Наша мастерская"
-      },
-      "status": "play",
-      "id": "hakkimizda",
-      "path": "hakkimizda",
-      "category": "",
-      "url": "",
-      "index": 1,
-      "icon": "info",
-      "desing": {
-        "header": [],
-        "body": [
-          "aggkrn",
-          "hnlmfy"
-        ],
-        "footer": []
-      },
-      "pathnext": "",
-      "description": {
-        "tr": "1979’dan beri el işçiliği altın takı; fiyat için danışın.",
-        "en": "Handmade gold jewellery since 1979; price on request.",
-        "ar": "حليّ ذهبية يدوية الصنع منذ 1979؛ السعر عند الاستفسار.",
-        "de": "Handgefertigter Goldschmuck seit 1979; Preis auf Anfrage.",
-        "ru": "Ручная золотая ювелирная работа с 1979 года; цена по запросу."
-      }
-    },
-    {
-      "id": "7q593xuokp",
-      "name": {
-        "tr": "Ayar ve güvence",
-        "en": "Karat and care",
-        "ar": "العيار والضمان",
-        "de": "Karat & Pflege",
-        "ru": "Карат и уход"
+        "tr": "Teslimat ve iade",
+        "en": "Delivery and returns",
+        "ar": "التسليم والاسترجاع",
+        "de": "Neue Seite",
+        "ru": "Новая страница"
       },
       "description": {
-        "tr": "Ayar rehberi ve satış sonrası hizmetler.",
-        "en": "Karat guide and after-sales services.",
-        "ar": "دليل العيار وخدمات ما بعد البيع.",
-        "de": "Größenratgeber und Kundendienst.",
-        "ru": "Размерный гид и послепродажное обслуживание."
+        "tr": "Teslimat, iade, garanti ve cayma hakkı bilgileri.",
+        "en": "Delivery, returns, warranty and withdrawal information.",
+        "ar": "معلومات التسليم والاسترجاع والضمان وحق العدول.",
+        "de": "",
+        "ru": ""
       },
-      "path": "sorular",
-      "icon": "help",
+      "path": "teslimat",
+      "icon": "local_shipping",
       "category": "",
       "status": "play",
       "desing": {
         "header": [],
         "body": [
-          "w4nq35",
-          "ckykyu"
+          "scghea"
         ],
         "footer": []
       },
-      "index": 2
-    },
-    {
-      "id": "cjxnvax85s",
-      "name": {
-        "tr": "Basında",
-        "en": "In the press",
-        "ar": "في الصحافة",
-        "de": "In der Presse",
-        "ru": "В прессе"
-      },
-      "description": {
-        "tr": "Kurgusal basın manşetleri.",
-        "en": "Fictional press headlines.",
-        "ar": "عناوين صحفية افتراضية.",
-        "de": "Fiktive Presseüberschriften.",
-        "ru": "Вымышленные заголовки прессы."
-      },
-      "path": "referanslar",
-      "icon": "stars",
-      "category": "",
-      "status": "play",
-      "desing": {
-        "header": [],
-        "body": [
-          "xk27i9",
-          "rzfj4y"
-        ],
-        "footer": []
-      },
-      "index": 3
-    },
-    {
-      "id": "jrjsl6oa5k",
-      "name": {
-        "tr": "Randevu",
-        "en": "Book a visit",
-        "ar": "احجز موعدًا",
-        "de": "Termin",
-        "ru": "Запись"
-      },
-      "description": {
-        "tr": "Özel gösterim randevusu.",
-        "en": "Private viewing appointment.",
-        "ar": "موعد عرض خاص.",
-        "de": "Termin für eine private Vorführung.",
-        "ru": "Запись на частный показ."
-      },
-      "path": "teklif-al",
-      "icon": "request_quote",
-      "category": "",
-      "status": "play",
-      "desing": {
-        "header": [],
-        "body": [
-          "rzfj4y",
-          "dd99jq"
-        ],
-        "footer": []
-      },
-      "index": 4
-    },
-    {
-      "name": {
-        "tr": "İletişim",
-        "en": "Contact",
-        "ar": "اتصل بنا",
-        "de": "Kontakt",
-        "ru": "Контакты"
-      },
-      "status": "play",
-      "id": "iletisim",
-      "path": "iletisim",
-      "category": "",
-      "url": "",
-      "index": 5,
-      "icon": "call",
-      "desing": {
-        "header": [],
-        "body": [
-          "dd99jq",
-          "k8mp01"
-        ],
-        "footer": []
-      },
-      "pathnext": "",
-      "description": {
-        "tr": "Adres, telefon ve çalışma saatleri.",
-        "en": "Address, phone and opening hours.",
-        "ar": "العنوان والهاتف وساعات العمل.",
-        "de": "Adresse, Telefon und Öffnungszeiten.",
-        "ru": "Адрес, телефон и часы работы."
-      }
+      "index": 1
     }
   ],
   "desc": []

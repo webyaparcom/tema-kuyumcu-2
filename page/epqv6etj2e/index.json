@@ -1,0 +1,74 @@
+{
+  "id": "epqv6etj2e",
+  "name": {
+    "tr": "925 Ayar Gümüş Bileklik",
+    "en": "925 Silver Bracelet",
+    "ar": "سوار فضة عيار 925",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "9 gr · 925 ayar gümüş · işçilik 520 TL. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+    "en": "9 g · 925 sterling silver · labour 520 TRY. Indicative price; final price set by live rate and weighing.",
+    "ar": "9 غ · فضة عيار 925 · المصنعية 520 ليرة. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "gumus-bileklik",
+  "icon": "diamond",
+  "category": "gumus",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "n8y7t1"
+    ],
+    "footer": []
+  },
+  "index": 3,
+  "url": "",
+  "text": {
+    "tr": "<p>9 gr · 925 ayar gümüş · işçilik 520 TL. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.</p><ul><li>Ayar (milyem damgası): 925 ayar gümüş</li><li>Ağırlık: 9 gr</li><li>İşçilik: 520 TL</li><li><strong>Fiyat (KDV dahil): 1.260 TL</strong></li></ul><p>Fiyat temsilîdir, canlı kur değildir; kesin bedel güncel kur ve tartımla belirlenir.</p>",
+    "en": "<p>9 g · 925 sterling silver · labour 520 TRY. Indicative price; final price set by live rate and weighing.</p><ul><li>Karat (fineness hallmark): 925 sterling silver</li><li>Weight: 9 g</li><li>Making charge: 520 TL</li><li><strong>Price (VAT incl.): 1.260 TL</strong></li></ul><p>Indicative price, not a live rate; the final price is set by the current rate and weighing.</p>",
+    "ar": "<p>9 غ · فضة عيار 925 · المصنعية 520 ليرة. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p><ul><li>العيار (دمغة الميليم): فضة عيار 925</li><li>الوزن: 9 غ</li><li>المصنعية: 520 ليرة</li><li><strong>السعر (شامل الضريبة): 1.260 TL</strong></li></ul><p>السعر تقديري وليس سعرًا حيًا؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p>"
+  },
+  "title": {
+    "tr": "925 Ayar Gümüş Bileklik",
+    "en": "925 Silver Bracelet",
+    "ar": "سوار فضة عيار 925",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.768Z",
+  "update": "2026-12-03T21:50:53.409Z",
+  "desc": {
+    "ayar": {
+      "tr": "925 ayar gümüş",
+      "en": "925 sterling silver",
+      "ar": "فضة عيار 925"
+    },
+    "agirlik": {
+      "tr": "9 gr",
+      "en": "9 g",
+      "ar": "9 غ"
+    },
+    "iscilik": {
+      "tr": "520 TL",
+      "en": "520 TL",
+      "ar": "520 ليرة"
+    }
+  },
+  "price": 1260,
+  "stock": 25,
+  "stock_status": "in_stock",
+  "image": "/img/kuyumcu-urun-kolye-1.webp",
+  "badges": [],
+  "sku": "gumus-bileklik"
+}

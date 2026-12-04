@@ -11,23 +11,21 @@
   "id": "iletisim",
   "url": "",
   "path": "iletisim",
-  "index": 5,
-  "icon": "call",
+  "index": 11,
+  "icon": "contact_mail",
   "desing": {
     "header": [],
     "body": [
-      "dd99jq",
-      "k8mp01"
+      "e3ct01",
+      "e3mp01"
     ],
     "footer": []
   },
   "pathnext": "",
   "description": {
-    "tr": "Adres, telefon ve çalışma saatleri.",
-    "en": "Address, phone and opening hours.",
-    "ar": "العنوان والهاتف وساعات العمل.",
-    "de": "Adresse, Telefon und Öffnungszeiten.",
-    "ru": "Адрес, телефон и часы работы."
+    "tr": "Adres, telefon ve e-posta.",
+    "en": "Address, phone and email.",
+    "ar": "العنوان والهاتف والبريد."
   },
   "spot": {
     "tr": "",
@@ -43,13 +41,11 @@
     "ru": "Контакты"
   },
   "keyword": {
-    "tr": "iletişim",
-    "en": "contact",
-    "ar": "اتصال",
-    "de": "Kontakt",
-    "ru": "контакты"
+    "tr": "",
+    "en": "",
+    "ar": ""
   },
   "text": {},
-  "update": "2026-11-16T11:41:50.557Z",
+  "update": "2026-12-03T21:50:53.529Z",
   "date": "2026-10-30"
 }

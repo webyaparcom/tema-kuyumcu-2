@@ -1,0 +1,74 @@
+{
+  "id": "ezwe40s6v1",
+  "name": {
+    "tr": "14 Ayar Burgu Yüzük",
+    "en": "14K Twisted Ring",
+    "ar": "خاتم مبروم عيار 14",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "2,8 gr · 14 ayar (585) · işçilik 110 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+    "en": "2.8 g · 14K (585) · labour 110 per mille. Indicative price; final price set by live rate and weighing.",
+    "ar": "2.8 غ · عيار 14 (585) · المصنعية 110 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "yuzuk-14-burgu",
+  "icon": "diamond",
+  "category": "yuzuk",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "ribz7w"
+    ],
+    "footer": []
+  },
+  "index": 6,
+  "url": "",
+  "text": {
+    "tr": "<p>2,8 gr · 14 ayar (585) · işçilik 110 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.</p><ul><li>Ayar (milyem damgası): 14 ayar (585)</li><li>Ağırlık: 2,8 gr</li><li>İşçilik: 110 milyem</li><li><strong>Fiyat (KDV dahil): 11.770 TL</strong></li></ul><p>Fiyat temsilîdir, canlı kur değildir; kesin bedel güncel kur ve tartımla belirlenir.</p>",
+    "en": "<p>2.8 g · 14K (585) · labour 110 per mille. Indicative price; final price set by live rate and weighing.</p><ul><li>Karat (fineness hallmark): 14K (585)</li><li>Weight: 2.8 g</li><li>Making charge: 110 per mille</li><li><strong>Price (VAT incl.): 11.770 TL</strong></li></ul><p>Indicative price, not a live rate; the final price is set by the current rate and weighing.</p>",
+    "ar": "<p>2.8 غ · عيار 14 (585) · المصنعية 110 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p><ul><li>العيار (دمغة الميليم): عيار 14 (585)</li><li>الوزن: 2.8 غ</li><li>المصنعية: 110 ميليم</li><li><strong>السعر (شامل الضريبة): 11.770 TL</strong></li></ul><p>السعر تقديري وليس سعرًا حيًا؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p>"
+  },
+  "title": {
+    "tr": "14 Ayar Burgu Yüzük",
+    "en": "14K Twisted Ring",
+    "ar": "خاتم مبروم عيار 14",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.735Z",
+  "update": "2026-12-03T21:50:53.375Z",
+  "desc": {
+    "ayar": {
+      "tr": "14 ayar (585)",
+      "en": "14K (585)",
+      "ar": "عيار 14 (585)"
+    },
+    "agirlik": {
+      "tr": "2,8 gr",
+      "en": "2.8 g",
+      "ar": "2.8 غ"
+    },
+    "iscilik": {
+      "tr": "110 milyem",
+      "en": "110 per mille",
+      "ar": "110 ميليم"
+    }
+  },
+  "price": 11770,
+  "stock": 25,
+  "stock_status": "in_stock",
+  "image": "/img/kuyumcu-urun-yuzuk-3.webp",
+  "badges": [],
+  "sku": "yuzuk-14-burgu"
+}

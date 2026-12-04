@@ -15,16 +15,16 @@
     "ru": "Защита персональных данных"
   },
   "keyword": {
-    "tr": "Kişisel Veriler",
-    "en": "personal data, privacy notice, KVKK, Law No. 6698",
-    "ar": "البيانات الشخصية, إشعار الخصوصية, KVKK, القانون رقم 6698",
-    "de": "Personenbezogene Daten",
-    "ru": "Персональные данные"
+    "tr": "Kişisel Veriler, Mihri Kuyum",
+    "en": "personal data, privacy notice, KVKK, Law No. 6698, Mihri Kuyum",
+    "ar": "البيانات الشخصية, إشعار الخصوصية, KVKK, القانون رقم 6698, Mihri Kuyum",
+    "de": "",
+    "ru": ""
   },
   "path": "kisiselveriler",
   "icon": "shield",
   "category": "",
-  "status": "play",
+  "status": "pause",
   "desing": {
     "header": [],
     "body": [],
@@ -46,11 +46,11 @@
     "de": "Personenbezogene Daten",
     "ru": "Персональные данные"
   },
-  "date": "2026-11-16T11:23:20.861Z",
-  "update": "2026-11-16T11:41:50.570Z",
-  "sablonIzi": "2408e15d57092645",
+  "date": "2026-12-03T14:03:54.057Z",
+  "update": "2026-12-03T21:50:53.543Z",
+  "sablonIzi": "5a2679e9d2b0bc3f",
   "sablonIziDil": {
-    "en": "30af3964eb088706",
-    "ar": "0c87b73d24c21e5c"
+    "en": "667bdc0b50bc4ce7",
+    "ar": "6fa560f8318b3a86"
   }
 }

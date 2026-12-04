@@ -1,0 +1,128 @@
+{
+  "name": "Sepet Pro",
+  "desing": {
+    "max": "1200px",
+    "bgcolor": "transparent",
+    "currency": "₺",
+    "kargoUcret": "0",
+    "ucretsizKargoLimit": "0",
+    "urunlerUrl": "urunler",
+    "odemeUrl": "odeme",
+    "title": {
+      "tr": "Sepetim",
+      "en": "My Cart"
+    },
+    "loadingText": {
+      "tr": "Sepet yükleniyor",
+      "en": "Loading cart"
+    },
+    "emptyTitle": {
+      "tr": "Sepetiniz boş",
+      "en": "Your cart is empty"
+    },
+    "emptyText": {
+      "tr": "Beğendiğiniz ürünleri sepete ekleyin, siparişinizi birkaç adımda tamamlayın.",
+      "en": "Add the products you like to your cart and complete your order in a few steps."
+    },
+    "shopText": {
+      "tr": "Alışverişe başla",
+      "en": "Start shopping"
+    },
+    "listLabel": {
+      "tr": "Sepetteki ürünler",
+      "en": "Products in cart"
+    },
+    "unitLabel": {
+      "tr": "Birim fiyat",
+      "en": "Unit price"
+    },
+    "qtyLabel": {
+      "tr": "Adet",
+      "en": "Quantity"
+    },
+    "decText": {
+      "tr": "Adedi azalt",
+      "en": "Decrease quantity"
+    },
+    "incText": {
+      "tr": "Adedi artır",
+      "en": "Increase quantity"
+    },
+    "removeText": {
+      "tr": "Ürünü sepetten çıkar",
+      "en": "Remove product from cart"
+    },
+    "removedText": {
+      "tr": "Ürün sepetten çıkarıldı",
+      "en": "Product removed from cart"
+    },
+    "updatedText": {
+      "tr": "Sepet güncellendi",
+      "en": "Cart updated"
+    },
+    "itemsText": {
+      "tr": "ürün",
+      "en": "items"
+    },
+    "summaryTitle": {
+      "tr": "Sipariş Özeti",
+      "en": "Order Summary"
+    },
+    "subtotalText": {
+      "tr": "Ara toplam",
+      "en": "Subtotal"
+    },
+    "shippingText": {
+      "tr": "Kargo",
+      "en": "Shipping"
+    },
+    "freeText": {
+      "tr": "Ücretsiz",
+      "en": "Free"
+    },
+    "shipLaterText": {
+      "tr": "Ödeme adımında hesaplanır",
+      "en": "Calculated at checkout"
+    },
+    "shipRemainText": {
+      "tr": "Ücretsiz kargo için %s daha ekleyin",
+      "en": "Add %s more for free shipping"
+    },
+    "shipReachedText": {
+      "tr": "Tebrikler, kargonuz ücretsiz!",
+      "en": "Congratulations, your shipping is free!"
+    },
+    "totalText": {
+      "tr": "Toplam",
+      "en": "Total"
+    },
+    "serverNote": {
+      "tr": "Kesin tutar ve kargo ücreti ödeme adımında sunucuda hesaplanır.",
+      "en": "The final amount and shipping fee are calculated on the server at checkout."
+    },
+    "checkoutText": {
+      "tr": "Ödemeye geç",
+      "en": "Proceed to checkout"
+    },
+    "continueText": {
+      "tr": "Alışverişe devam et",
+      "en": "Continue shopping"
+    },
+    "secureText": {
+      "tr": "Güvenli alışveriş",
+      "en": "Secure shopping"
+    },
+    "kuponAlani": false,
+    "demoKuponlar": ""
+  },
+  "data": [],
+  "category": "e-commerce",
+  "description": "Profesyonel sepet sayfası (PLAN-PRO F3). MxStore (mxCartV1) ile satır listesi, adet −/+ ve giriş alanı, satır silme (çıkış animasyonu), ara toplam / kargo / toplam özeti, ücretsiz kargo ilerleme çubuğu (desing.ucretsizKargoLimit), boş sepet durumu ve iskelet yükleme. Sepet değişince (mx:sepet, diğer sekmeler) yeniden çizer; footer/sepet-widget ile aynı veriyi paylaşır. v1.2.0 (parite #10): adet/kademeli indirim — satırda üstü çizili liste fiyatı + kademe çipi + «X adet daha» ipucu, özette «Adet indirimi» satırı (MxStore.kademe). v1.3.0 (parite #25): miktar bazlı kampanya — X al Y öde satır çipi, hediye ürün satırı (ücretsiz), «N ürün daha / X ₺ daha» ipucu bandı + ilerleme çubuğu, özette kampanya başına indirim satırı; kupon kampanya sonrası tutardan (MxStore.kampanya, site belgesi magaza-kampanya.json). v1.4.0 (parite #29): tahmini teslim — özet kartında «26 Kas Per – 27 Kas Cum arası kapınızda», kesim saati geri sayımı ya da kargo günü ve teslimat bölgesi seçici (MxStore.teslim.sepet: satırların en uzun hazırlığı; site belgesi magaza-teslim.json; bölge PDP ve ödeme ile ortak). v1.5.0 (parite #28): desi/ağırlık + bölgeye göre kargo — MxStore.kargo tarifesi (magaza-teslim.json kargo + bölge kargoEk) düz kargo ücretinin yerine geçer; kargo satırında «(Ege · 4 desi)», tarife notu, bölge seçimi tutarı da değiştirir. v1.6.0 (parite #30): KDV — toplamın altında «KDV (dahil)» satırı + oran kırılımı («KDV %20» · «KDV %10»); kampanya ve kupon sonrası net tutar + kargo üzerinden (MxStore.kdv; site belgesi magaza-vergi.json, ürün oranı eticaret-kdv PDP defterinden ya da belgenin urunler özetinden). Fiyatlar KDV dahil — toplama eklenmez.",
+  "version": "1.6.0",
+  "icon": "shopping_cart",
+  "veri": {
+    "statik": true,
+    "dinamik": true,
+    "kaynak": "desing/data | MxStore (/api/*) | kupon: /api/public/kupon/dogrula ya da desing.demoKuponlar | kampanya: magaza-kampanya.json (webmakerdata) → data-mx-kampanyalar | KDV: magaza-vergi.json → data-mx-vergi"
+  }
+}

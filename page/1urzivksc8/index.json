@@ -1,0 +1,47 @@
+{
+  "id": "1urzivksc8",
+  "name": {
+    "tr": "Yüzük",
+    "en": "Rings",
+    "ar": "خواتم",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "Yüzük",
+    "en": "Rings",
+    "ar": "خواتم",
+    "de": "Ring",
+    "ru": "Кольцо"
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "yuzuk",
+  "icon": "diamond",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "e3uv01"
+    ],
+    "footer": []
+  },
+  "index": 4,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Yüzük",
+    "en": "Rings",
+    "ar": "خواتم",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.645Z",
+  "update": "2026-12-03T21:50:53.287Z"
+}

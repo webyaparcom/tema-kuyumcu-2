@@ -1,0 +1,46 @@
+{
+  "id": "bck_sepet",
+  "name": {
+    "tr": "Sepetim",
+    "en": "My cart",
+    "ar": "سلتي",
+    "de": "Mein Warenkorb",
+    "ru": "Моя корзина"
+  },
+  "description": {
+    "tr": "Sepetinizdeki ürünler.",
+    "en": "The products in your cart.",
+    "ar": "المنتجات في سلتك.",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "sepetim",
+  "icon": "shopping_cart",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "i521di"
+    ],
+    "footer": []
+  },
+  "index": 3,
+  "url": "",
+  "title": {
+    "tr": "Sepetim",
+    "en": "My cart",
+    "ar": "سلتي",
+    "de": "Mein Warenkorb",
+    "ru": "Моя корзина"
+  },
+  "date": "2026-12-03T14:03:59.365Z",
+  "update": "2026-12-03T21:50:53.487Z"
+}

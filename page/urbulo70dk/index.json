@@ -1,0 +1,47 @@
+{
+  "id": "urbulo70dk",
+  "name": {
+    "tr": "Kolye",
+    "en": "Necklaces",
+    "ar": "قلائد",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "Kolye",
+    "en": "Necklaces",
+    "ar": "قلائد",
+    "de": "Halskette",
+    "ru": "Колье"
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "kolye",
+  "icon": "diamond",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "e3uv01"
+    ],
+    "footer": []
+  },
+  "index": 6,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Kolye",
+    "en": "Necklaces",
+    "ar": "قلائد",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.630Z",
+  "update": "2026-12-03T21:50:53.271Z"
+}

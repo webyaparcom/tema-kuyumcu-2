@@ -1,0 +1,46 @@
+{
+  "id": "usr_bilgi",
+  "name": {
+    "tr": "Hesabım",
+    "en": "My account",
+    "ar": "حسابي",
+    "de": "Mein Konto",
+    "ru": "Мой аккаунт"
+  },
+  "description": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "hesabim",
+  "icon": "person",
+  "category": "",
+  "status": "pause",
+  "desing": {
+    "header": [],
+    "body": [
+      "0a23b7"
+    ],
+    "footer": []
+  },
+  "index": 3,
+  "url": "",
+  "title": {
+    "tr": "Hesabım",
+    "en": "My account",
+    "ar": "حسابي",
+    "de": "Mein Konto",
+    "ru": "Мой аккаунт"
+  },
+  "date": "2026-12-03T14:03:59.365Z",
+  "update": "2026-12-03T21:50:53.481Z"
+}

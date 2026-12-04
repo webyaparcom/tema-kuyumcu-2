@@ -1,0 +1,46 @@
+{
+  "id": "bck_sifre",
+  "name": {
+    "tr": "Şifre sıfırlama",
+    "en": "Reset password",
+    "ar": "استعادة كلمة المرور",
+    "de": "",
+    "ru": ""
+  },
+  "description": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "sifre-sifirlama",
+  "icon": "lock_reset",
+  "category": "",
+  "status": "pause",
+  "desing": {
+    "header": [],
+    "body": [
+      "apyyvf"
+    ],
+    "footer": []
+  },
+  "index": 2,
+  "url": "",
+  "title": {
+    "tr": "Şifre sıfırlama",
+    "en": "Reset password",
+    "ar": "استعادة كلمة المرور",
+    "de": "",
+    "ru": ""
+  },
+  "date": "2026-12-03T14:03:59.365Z",
+  "update": "2026-12-03T21:50:53.457Z"
+}

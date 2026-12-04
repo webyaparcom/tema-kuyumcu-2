@@ -1,0 +1,76 @@
+{
+  "id": "rqiob5z043",
+  "name": {
+    "tr": "Pırlanta Beştaş Yüzük 0,50 ct",
+    "en": "Five-Stone Diamond Ring 0.50 ct",
+    "ar": "خاتم ألماس خماسي 0.50 قيراط",
+    "de": "Neue Seite",
+    "ru": "Новая страница"
+  },
+  "description": {
+    "tr": "3,4 gr · 18 ayar (750) · işçilik 160 milyem · 0,50 ct F renk VS1 berraklık, IGI sertifikalı. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+    "en": "3.4 g · 18K (750) · labour 160 per mille · 0.50 ct, colour F, clarity VS1, IGI certified. Indicative price; final price set by live rate and weighing.",
+    "ar": "3.4 غ · عيار 18 (750) · المصنعية 160 ميليم · 0.50 قيراط، اللون F، النقاء VS1، شهادة IGI. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.",
+    "de": "",
+    "ru": ""
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": "",
+    "de": "",
+    "ru": ""
+  },
+  "path": "bestas",
+  "icon": "diamond",
+  "category": "pirlanta",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "umldw9"
+    ],
+    "footer": []
+  },
+  "index": 10,
+  "url": "",
+  "text": {
+    "tr": "<p>3,4 gr · 18 ayar (750) · işçilik 160 milyem · 0,50 ct F renk VS1 berraklık, IGI sertifikalı. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.</p><ul><li>Ayar (milyem damgası): 18 ayar (750)</li><li>Ağırlık: 3,4 gr</li><li>İşçilik: 160 milyem</li><li>Taş: 0.5 ct · F · VS1 · IGI</li><li><strong>Fiyat (KDV dahil): 114.720 TL</strong></li></ul><p>Fiyat temsilîdir, canlı kur değildir; kesin bedel güncel kur ve tartımla belirlenir.</p>",
+    "en": "<p>3.4 g · 18K (750) · labour 160 per mille · 0.50 ct, colour F, clarity VS1, IGI certified. Indicative price; final price set by live rate and weighing.</p><ul><li>Karat (fineness hallmark): 18K (750)</li><li>Weight: 3.4 g</li><li>Making charge: 160 per mille</li><li>Stone: 0.5 ct · F · VS1 · IGI</li><li><strong>Price (VAT incl.): 114.720 TL</strong></li></ul><p>Indicative price, not a live rate; the final price is set by the current rate and weighing.</p>",
+    "ar": "<p>3.4 غ · عيار 18 (750) · المصنعية 160 ميليم · 0.50 قيراط، اللون F، النقاء VS1، شهادة IGI. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p><ul><li>العيار (دمغة الميليم): عيار 18 (750)</li><li>الوزن: 3.4 غ</li><li>المصنعية: 160 ميليم</li><li>الحجر: 0.5 ct · F · VS1 · IGI</li><li><strong>السعر (شامل الضريبة): 114.720 TL</strong></li></ul><p>السعر تقديري وليس سعرًا حيًا؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p>"
+  },
+  "title": {
+    "tr": "Pırlanta Beştaş Yüzük 0,50 ct",
+    "en": "Five-Stone Diamond Ring 0.50 ct",
+    "ar": "خاتم ألماس خماسي 0.50 قيراط",
+    "de": "Neue Seite | Lâl Mücevher",
+    "ru": "Новая страница | Lâl Mücevher"
+  },
+  "date": "2026-12-03T14:03:59.696Z",
+  "update": "2026-12-03T21:50:53.341Z",
+  "desc": {
+    "ayar": {
+      "tr": "18 ayar (750)",
+      "en": "18K (750)",
+      "ar": "عيار 18 (750)"
+    },
+    "agirlik": {
+      "tr": "3,4 gr",
+      "en": "3.4 g",
+      "ar": "3.4 غ"
+    },
+    "iscilik": {
+      "tr": "160 milyem",
+      "en": "160 per mille",
+      "ar": "160 ميليم"
+    }
+  },
+  "price": 114720,
+  "stock": 25,
+  "stock_status": "in_stock",
+  "image": "/img/kuyumcu-urun-yuzuk-1.webp",
+  "badges": [
+    "new"
+  ],
+  "sku": "bestas"
+}
