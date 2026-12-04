@@ -847,9 +847,9 @@
           "ar": "تم استلام اشتراكك في النشرة. شكرًا لك!"
         },
         "copyright": {
-          "tr": "Lâl Mücevher © 2026 — demo site.",
-          "en": "Lâl Mücevher © 2026 — demo site.",
-          "ar": "Lâl Mücevher © 2026 — موقع تجريبي."
+          "tr": "Cevdet Mücevherat © 2026 — demo site.",
+          "en": "Cevdet Mücevherat © 2026 — demo site.",
+          "ar": "Cevdet Mücevherat © 2026 — موقع تجريبي."
         },
         "newsletter_url": "",
         "newsletter_error": {
@@ -1290,14 +1290,14 @@
       "id": "e3in01",
       "desing": {
         "name": {
-          "tr": "Lâl Mücevher",
-          "en": "Lâl Jewellery",
-          "ar": "لال للمجوهرات"
+          "tr": "Cevdet Mücevherat",
+          "en": "Cevdet Mücevherat",
+          "ar": "Cevdet Mücevherat"
         },
         "description": {
-          "tr": "Lâl Mücevher, İzmir Alsancak’ta pırlanta ve alyans üzerine çalışan kurgusal bir online butiktir; her parça milyem damgası ve tartım kaydıyla gönderilir.",
-          "en": "Lâl Jewellery is a fictional online boutique in Izmir Alsancak focused on diamonds and wedding bands; every piece ships with its hallmark and weighing record.",
-          "ar": "لال للمجوهرات متجر إلكتروني افتراضي في ألسنجاك بإزمير متخصص في الألماس والدبل؛ تُشحن كل قطعة مع دمغة العيار وسجل الوزن."
+          "tr": "Cevdet Mücevherat, İzmir Alsancak’ta pırlanta ve alyans üzerine çalışan kurgusal bir online butiktir; her parça milyem damgası ve tartım kaydıyla gönderilir.",
+          "en": "Cevdet Mücevherat is a fictional online boutique in Izmir Alsancak focused on diamonds and wedding bands; every piece ships with its hallmark and weighing record.",
+          "ar": "Cevdet Mücevherat متجر إلكتروني افتراضي في ألسنجاك بإزمير متخصص في الألماس والدبل؛ تُشحن كل قطعة مع دمغة العيار وسجل الوزن."
         },
         "name2": {
           "tr": "Sertifikalı pırlanta",
