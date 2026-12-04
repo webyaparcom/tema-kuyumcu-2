@@ -2,9 +2,9 @@
   "order": true,
   "user": false,
   "description": {
-    "tr": "Lâl Mücevher: pırlanta tektaş ve beştaş, 14 ayar alyans çifti, 14–18 ayar kolye ve küpe, gümüş 925; her üründe ayar, gram, işçilik ve TL fiyat. Demo site; içerik kurgusaldır.",
-    "en": "Lâl Jewellery: diamond solitaire and five-stone rings, 14K wedding band pairs, 14–18K necklaces and earrings, 925 silver; karat, weight, making charge and TRY price on every item. Demo site; content is fictional.",
-    "ar": "لال للمجوهرات: خواتم ألماس سوليتير وخماسية، دبل زواج عيار 14، قلائد وأقراط عيار 14–18، فضة 925؛ العيار والوزن والمصنعية والسعر بالليرة لكل منتج. موقع تجريبي؛ المحتوى افتراضي.",
+    "tr": "Cevdet Mücevherat: pırlanta tektaş ve beştaş, 14 ayar alyans çifti, 14–18 ayar kolye ve küpe, gümüş 925; her üründe ayar, gram, işçilik ve TL fiyat. Demo site; içerik kurgusaldır.",
+    "en": "Cevdet Mücevherat: diamond solitaire and five-stone rings, 14K wedding band pairs, 14–18K necklaces and earrings, 925 silver; karat, weight, making charge and TRY price on every item. Demo site; content is fictional.",
+    "ar": "Cevdet Mücevherat: خواتم ألماس سوليتير وخماسية، دبل زواج عيار 14، قلائد وأقراط عيار 14–18، فضة 925؛ العيار والوزن والمصنعية والسعر بالليرة لكل منتج. موقع تجريبي؛ المحتوى افتراضي.",
     "de": "Mihri Kuyum: Schaufenster mit gestempelten Goldringen, Halsketten, Armbändern und Ohrringen; Preise auf Anfrage, Größenanpassung in der Werkstatt. Demo-Website; die Inhalte sind fiktiv.",
     "ru": "Mihri Kuyum: витрина золотых колец, колье, браслетов и серёг с пробирным клеймом; цены по запросу, подгонка размера в мастерской. Демо-сайт; содержание вымышленное."
   },
@@ -16,7 +16,7 @@
     "ru": "ювелир, золотое кольцо, обручальное кольцо, колье, браслет, проба"
   },
   "category": "Eticaret",
-  "name": "Lâl Mücevher",
+  "name": "Cevdet Mücevherat",
   "domain": "kuyumcu-2.webyapar.com",
   "langs": {
     "tr": true,
